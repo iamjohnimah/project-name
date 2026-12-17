@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" style="background:#fdfcf9;color:#201e1b;color-scheme:only light">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Project Name — New Arrivals</title>
+<link rel="stylesheet" href="style.css">
+<body style="background:#fdfcf9;color:#201e1b">
+<header>
+<nav id="dept" aria-label="Shop"></nav>
+<button class="logo" onclick="reset()">Project Name</button>
+<div class="tools">
+<label class="search"><span data-icon="search"></span><input type="search" id="query" placeholder="Search" aria-label="Search designers and items"></label>
+<button aria-label="Saved items and looks" onclick="wardrobe()" id="heart"></button>
+<button aria-label="Account" onclick="account()" data-icon="user"></button>
+</div>
+</header>
+<main>
+<section id="collection">
+<div class="intro"><h1>New arrivals</h1><button class="room" onclick="room()"><span data-icon="scan"></span><span>Fitting room</span></button>
+</div>
+<section class="catalog">
+<div class="bar"><nav id="cats"></nav><div class="controls">
+<span id="count" role="status"></span>
+<button id="filters" onclick="filterPanel()"></button>
+<label class="sort"><span data-icon="sort"></span><span id="order">Sort by</span><select id="sort" aria-label="Sort by"><option>Featured</option><option>Price low to high</option><option>Price high to low</option><option>Designer A–Z</option></select></label>
+</div></div>
+<div id="grid"></div>
+<p class="note">Preview collection · Sample products and USD prices · Retailer links are untracked</p>
+</section></section>
+<section id="product" hidden></section></main>
+<footer><div><strong>Project Name</strong><p>United States / USD</p></div><div><b>My space</b><button onclick="account()">My account</button><button onclick="room()">Fitting room</button><button onclick="wardrobe()">Saved items & looks</button><button onclick="compare()">Compare</button></div><div id="help"><b>Customer care</b></div><div id="about"><b>Project Name</b></div><div><b>Follow us</b><a href="#" aria-disabled="true">Instagram ↗</a><a href="#" aria-disabled="true">TikTok ↗</a><a href="#" aria-disabled="true">Pinterest ↗</a></div></footer>
+<dialog aria-label="Shopping panel"><div id="panel"></div></dialog>
+<script src="catalog.js"></script>
+<script src="app.js"></script>
+</body></html>
